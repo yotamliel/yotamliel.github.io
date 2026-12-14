@@ -2,742 +2,783 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- SEO ESSENTIALS -->
     <title>Yotam Liel</title>
-    <meta name="description" content="Yotam Liel – Postdoctoral Research Fellow at Cornell Tech. Research in algorithmic conformity, human–AI interaction, decision-making, and algorithmic management.">
-    <meta name="keywords" content="Yotam Liel, Yotam Liel Cornell Tech, algorithmic conformity, AI advice, human AI collaboration, Cornell Tech, Social Technologies Lab">
+    <meta name="description" content="Yotam Liel – Postdoctoral Research Fellow at Cornell Tech and Rothschild Postdoctoral Fellow. Research on algorithmic conformity, human–AI interaction, and how AI shapes judgment, work, and social interaction.">
     <meta name="author" content="Yotam Liel">
     <meta name="google-site-verification" content="JY0MTjgIFV7HyPuNYy9xRijBsnozRnacUgxCTo1UJl4" />
+    <link rel="canonical" href="https://yotamliel.github.io/">
 
-    <!-- Social / Open Graph (for Google, LinkedIn, Twitter previews) -->
+    <!-- Social previews (LinkedIn, X, Slack, etc.) – image URL must be absolute -->
     <meta property="og:title" content="Yotam Liel">
-    <meta property="og:description" content="Postdoctoral Research Fellow at Cornell Tech researching algorithmic conformity, AI recommendations, and human–AI interaction.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://yotamliel.github.io">
-    <meta property="og:image" content="profile.jpg">
+    <meta property="og:description" content="Postdoctoral Research Fellow at Cornell Tech researching algorithmic conformity, AI advice, and human–AI interaction.">
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://yotamliel.github.io/">
+    <meta property="og:image" content="https://yotamliel.github.io/profile.jpg">
+    <meta name="twitter:card" content="summary">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Structured data: helps Google show a proper profile result -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Yotam Liel",
+      "url": "https://yotamliel.github.io/",
+      "image": "https://yotamliel.github.io/profile.jpg",
+      "email": "mailto:yl4363@cornell.edu",
+      "jobTitle": "Postdoctoral Research Fellow",
+      "affiliation": { "@type": "CollegeOrUniversity", "name": "Cornell Tech, Cornell University" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Tel Aviv University" },
+      "knowsAbout": ["Algorithmic conformity", "Human–AI interaction", "AI advice", "Information systems"],
+      "sameAs": [
+        "https://scholar.google.com/citations?user=1L_Vy-8AAAAJ&hl=en",
+        "https://www.linkedin.com/in/yotam-liel/"
+      ]
+    }
+    </script>
 
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="favicon.ico">
-    
-    <!-- Preconnect to external domains for performance -->
+
+    <!-- Performance: connect early to font/icon hosts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com">
 
-    <!-- Fonts + Icons -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Fonts: Inter for text, Source Serif 4 for name and headings -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+    <!-- Icons: Font Awesome + Academicons (proper Google Scholar icon) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
 
     <style>
         :root {
-            --primary-color: #2c3e50;
-            --secondary-color: #3498db;
-            --text-dark: #333;
-            --text-light: #666;
-            --bg-light: #f8f9fa;
-            --border-color: #dee2e6;
-            --max-width: 1100px;
-            --shadow: 0 4px 6px rgba(0,0,0,0.1);
+            --ink: #1c2530;          /* name, headings */
+            --text: #333c47;         /* body text */
+            --muted: #6a7480;        /* secondary text */
+            --accent: #1d5f99;       /* links */
+            --accent-dark: #123f68;  /* link hover */
+            --rule: #e4e7eb;         /* dividers */
+            --soft: #f5f7f9;         /* subtle fills */
+            --gold: #a8740a;         /* award: winner */
+            --silver: #7b8591;       /* award: recognition / runner-up */
+            --max-width: 960px;
+            --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+            --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
         }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
 
-        /* Smooth scrolling */
-        html {
-            scroll-behavior: smooth;
-        }
+        html { scroll-behavior: smooth; scroll-padding-top: 72px; }
 
         body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-            background: white;
-            line-height: 1.5;
-            color: var(--text-dark);
+            font-family: var(--sans);
+            font-size: 16px;
+            line-height: 1.55;
+            color: var(--text);
+            background: #fff;
+            -webkit-font-smoothing: antialiased;
         }
 
-        /* Skip to main content link for accessibility */
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { color: var(--accent-dark); }
+
+        :focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 2px;
+            border-radius: 2px;
+        }
+
+        /* Skip link (accessibility) */
         .skip-link {
             position: absolute;
             top: -40px;
             left: 0;
-            background: var(--primary-color);
-            color: white;
-            padding: 8px;
-            text-decoration: none;
-            z-index: 100;
+            background: var(--ink);
+            color: #fff;
+            padding: 8px 12px;
+            z-index: 2000;
         }
-        
-        .skip-link:focus {
-            top: 0;
-        }
+        .skip-link:focus { top: 0; color: #fff; }
 
-        /* NAV */
+        /* ---------- NAV ---------- */
         .navbar {
-            background: #fff;
-            border-bottom: 1px solid var(--border-color);
             position: sticky;
             top: 0;
             z-index: 1000;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: saturate(180%) blur(8px);
+            -webkit-backdrop-filter: saturate(180%) blur(8px);
+            border-bottom: 1px solid var(--rule);
         }
-        
         .nav-container {
             max-width: var(--max-width);
             margin: auto;
-            padding: 1rem 2rem;
+            padding: 0.9rem 2rem;
             display: flex;
             justify-content: space-between;
             align-items: center;
         }
-        
         .nav-logo {
-            font-size: 1.5rem;
+            font-family: var(--serif);
+            font-size: 1.3rem;
             font-weight: 600;
-            color: var(--primary-color);
-            text-decoration: none;
-            transition: color 0.3s;
+            color: var(--ink);
         }
-        
-        .nav-logo:hover {
-            color: var(--secondary-color);
-        }
-        
+        .nav-logo:hover { color: var(--accent); }
         .nav-menu {
             list-style: none;
             display: flex;
-            gap: 1.5rem;
-            margin: 0;
-            padding: 0;
+            gap: 1.75rem;
         }
-        
         .nav-link {
-            text-decoration: none;
-            color: var(--text-dark);
+            color: var(--text);
             font-weight: 500;
-            transition: color 0.3s;
-            padding: 0.5rem 0;
+            font-size: 0.95rem;
+            padding: 0.4rem 0;
         }
-        
-        .nav-link:hover,
-        .nav-link:focus {
-            color: var(--secondary-color);
-        }
+        .nav-link:hover { color: var(--accent); }
 
-        /* Hamburger menu for mobile */
         .hamburger {
             display: none;
             flex-direction: column;
-            cursor: pointer;
             background: none;
             border: none;
-            padding: 0;
+            cursor: pointer;
+            padding: 6px;
         }
-        
         .hamburger span {
-            width: 25px;
-            height: 3px;
-            background: var(--primary-color);
-            margin: 3px 0;
-            transition: 0.3s;
             display: block;
+            width: 22px;
+            height: 2px;
+            margin: 3px 0;
+            background: var(--ink);
+            transition: transform 0.25s, opacity 0.25s;
         }
-        
-        .hamburger[aria-expanded="true"] span:nth-child(1) {
-            transform: rotate(-45deg) translate(-5px, 6px);
-        }
-        
-        .hamburger[aria-expanded="true"] span:nth-child(2) {
-            opacity: 0;
-        }
-        
-        .hamburger[aria-expanded="true"] span:nth-child(3) {
-            transform: rotate(45deg) translate(-5px, -6px);
-        }
+        .hamburger[aria-expanded="true"] span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+        .hamburger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+        .hamburger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
 
-        /* Layout */
+        /* ---------- LAYOUT ---------- */
         .container {
             max-width: var(--max-width);
             margin: auto;
-            padding: 2rem;
+            padding: 0 2rem 4rem;
+        }
+        section { padding: 1.75rem 0; }
+
+        h2 {
+            font-family: var(--serif);
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--ink);
+            margin-bottom: 1.1rem;
+            letter-spacing: -0.01em;
+        }
+        h2::after {
+            content: "";
+            display: block;
+            width: 32px;
+            height: 2px;
+            margin-top: 0.45rem;
+            background: var(--accent);
         }
 
-        /* HERO */
+        p { margin-bottom: 0.8rem; }
+        p:last-child { margin-bottom: 0; }
+
+        /* In-text links: quiet underline that strengthens on hover */
+        .prose a {
+            text-decoration: underline;
+            text-decoration-color: rgba(29, 95, 153, 0.35);
+            text-underline-offset: 3px;
+            text-decoration-thickness: 1px;
+            transition: text-decoration-color 0.2s;
+        }
+        .prose a:hover { text-decoration-color: currentColor; }
+
+        /* ---------- HERO ---------- */
         .hero {
             display: flex;
             gap: 2rem;
             align-items: center;
-            padding: 2.5rem 0;
+            padding: 2.75rem 0 1.5rem;
         }
-        
         .profile-img {
-            width: 180px;
-            height: 180px;
+            width: 168px;
+            height: 168px;
             border-radius: 50%;
-            background: #ccc;
             object-fit: cover;
-            box-shadow: var(--shadow);
+            background: var(--soft);
+            box-shadow: 0 4px 14px rgba(28, 37, 48, 0.14);
             flex-shrink: 0;
         }
-        
         .profile-info h1 {
-            font-size: 2.4rem;
-            margin-bottom: 0.2rem;
-            color: var(--primary-color);
+            font-family: var(--serif);
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: var(--ink);
             line-height: 1.1;
+            letter-spacing: -0.015em;
+            margin-bottom: 0.4rem;
         }
-        
         .title {
-            font-size: 1.2rem;
-            color: var(--text-dark);
-            margin-bottom: 0.2rem;
-            line-height: 1.3;
+            font-size: 1.1rem;
+            color: var(--text);
+            font-weight: 500;
+            line-height: 1.35;
+            margin-bottom: 0.15rem;
         }
-        
         .affiliation {
-            color: var(--text-light);
-            margin-top: 0.2rem;
-            line-height: 1.3;
+            color: var(--muted);
+            line-height: 1.35;
+            margin-bottom: 0;
         }
 
-        /* Social */
         .social-links {
             display: flex;
-            gap: 1rem;
-            margin-top: 0.8rem;
-        }
-        
-        .social-links a {
-            color: var(--text-light);
-            padding: 0.3rem;
-            font-size: 1.4rem;
-            transition: color 0.3s, transform 0.3s;
-        }
-        
-        .social-links a:hover,
-        .social-links a:focus {
-            color: var(--secondary-color);
-            transform: translateY(-2px);
-        }
-
-        /* Sections */
-        section {
-            padding: 2rem 0;
-        }
-        
-        section h2 {
-            color: var(--primary-color);
-            font-size: 1.9rem;
-            margin-bottom: 1rem;
-            border-bottom: 2px solid var(--secondary-color);
-            display: inline-block;
-            padding-bottom: 0.3rem;
-        }
-        
-        p {
-            color: var(--text-dark);
-            line-height: 1.5;
-            margin-bottom: 0.8rem;
-        }
-        
-        p a {
-            color: var(--secondary-color);
-            text-decoration: none;
-            border-bottom: 1px solid var(--secondary-color);
-            transition: opacity 0.3s;
-        }
-        
-        p a:hover,
-        p a:focus {
-            opacity: 0.8;
-        }
-
-        /* News */
-        .news-list {
+            align-items: center;
+            gap: 0.4rem;
+            margin-top: 0.9rem;
             list-style: none;
-            padding-left: 0;
-            margin: 0;
         }
-        
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            color: var(--muted);
+            font-size: 1.15rem;
+            transition: color 0.2s, background 0.2s;
+        }
+        .social-links a:hover { color: var(--accent); background: var(--soft); }
+        .social-links .cv-link {
+            width: auto;
+            height: 32px;
+            margin-left: 0.4rem;
+            padding: 0 0.85rem;
+            border: 1px solid var(--rule);
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--text);
+            gap: 0.4rem;
+        }
+        .social-links .cv-link:hover { border-color: var(--accent); background: transparent; }
+
+        /* ---------- NEWS ---------- */
+        .news-list { list-style: none; }
         .news-list li {
-            padding: 0.5rem 0;
-            border-bottom: 1px solid var(--border-color);
-            line-height: 1.4;
+            display: grid;
+            grid-template-columns: 7.5rem 1fr;
+            gap: 1rem;
+            padding: 0.55rem 0;
+            border-bottom: 1px solid var(--rule);
+            line-height: 1.45;
         }
-        
-        .news-list .date {
-            color: var(--secondary-color);
+        .news-list li:last-child { border-bottom: none; }
+        .news-date {
+            color: var(--muted);
+            font-size: 0.875rem;
+            font-variant-numeric: tabular-nums;
+            padding-top: 0.08rem;
+        }
+        .news-award { color: var(--gold); margin-right: 0.3rem; font-size: 0.85em; }
+
+        .news-more { margin-top: 0.25rem; }
+        .news-more summary {
+            cursor: pointer;
+            color: var(--accent);
+            font-size: 0.9rem;
+            font-weight: 500;
+            padding: 0.4rem 0;
+            list-style: none;
+        }
+        .news-more summary::-webkit-details-marker { display: none; }
+        .news-more summary::before {
+            content: "\f078";
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            font-size: 0.7rem;
+            margin-right: 0.45rem;
+            display: inline-block;
+            transition: transform 0.2s;
+        }
+        .news-more[open] summary::before { transform: rotate(180deg); }
+        .news-more[open] summary .more-label::before { content: "Show less"; }
+        .news-more:not([open]) summary .more-label::before { content: "Show earlier news"; }
+
+        /* ---------- PUBLICATIONS ---------- */
+        .pub-intro { color: var(--muted); margin-bottom: 1.4rem; }
+
+        .pub-group { margin-bottom: 1.8rem; }
+        .pub-group:last-child { margin-bottom: 0; }
+        .pub-group h3 {
+            font-size: 0.75rem;
             font-weight: 600;
-            margin-right: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--muted);
+            margin-bottom: 0.3rem;
         }
 
-        /* Publications */
-        .pub-item {
-            padding: 1.3rem;
-            background: var(--bg-light);
-            border-radius: 8px;
-            margin-bottom: 1.2rem;
-            transition: box-shadow 0.3s;
+        .pub-list { list-style: none; }
+        .pub {
+            display: grid;
+            grid-template-columns: 3.5rem 1fr;
+            gap: 1rem;
+            padding: 0.95rem 0;
+            border-top: 1px solid var(--rule);
         }
-        
-        .pub-item:hover {
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        .pub-year {
+            font-family: var(--serif);
+            font-size: 1rem;
+            color: var(--muted);
+            font-variant-numeric: tabular-nums;
+            padding-top: 0.05rem;
         }
-        
-        .pub-item h3 {
-            margin: 0 0 0.4rem 0;
-            color: var(--primary-color);
-            font-size: 1.1rem;
+        .pub-title {
+            font-family: var(--serif);
+            font-size: 1.12rem;
+            font-weight: 600;
             line-height: 1.3;
+            color: var(--ink);
+            margin-bottom: 0.3rem;
         }
-        
-        .pub-item h3 a {
-            color: inherit;
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-        
-        .pub-item h3 a:hover,
-        .pub-item h3 a:focus {
-            color: var(--secondary-color);
-        }
-        
-        .pub-item .venue {
-            color: var(--text-light);
-            margin-bottom: 0.2rem;
-            font-style: italic;
-            line-height: 1.3;
-        }
-        
-        .pub-item .authors {
-            color: var(--text-dark);
-            margin-bottom: 0.6rem;
-            line-height: 1.3;
-        }
+        .pub-title a { color: inherit; transition: color 0.2s; }
+        .pub-title a:hover { color: var(--accent); }
 
-        /* Publication links */
+        .pub-authors { font-size: 0.93rem; margin-bottom: 0.1rem; line-height: 1.4; }
+        .pub-authors .me { font-weight: 600; color: var(--ink); }
+        .pub-venue { font-size: 0.93rem; color: var(--muted); line-height: 1.4; margin-bottom: 0; }
+        .pub-venue cite { font-style: italic; }
+        .pub-note { font-size: 0.8rem; color: var(--muted); margin-top: 0.15rem; }
+
+        /* Status chip (under review / working paper) */
+        .status {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+            color: var(--accent);
+            border: 1px solid rgba(29, 95, 153, 0.35);
+            border-radius: 4px;
+            padding: 0.05rem 0.4rem;
+            margin-right: 0.35rem;
+            vertical-align: 1px;
+        }
+        .status.neutral { color: var(--muted); border-color: var(--rule); }
+
+        /* Awards: two tiers, told apart by icon and color, with the exact award name */
+        .award {
+            display: flex;
+            align-items: baseline;
+            gap: 0.45rem;
+            font-size: 0.88rem;
+            line-height: 1.4;
+            margin-top: 0.4rem;
+        }
+        .award i { font-size: 0.85rem; width: 1rem; text-align: center; flex-shrink: 0; }
+        .award.win { color: var(--ink); font-weight: 600; }
+        .award.win i { color: var(--gold); }
+        .award.honor { color: var(--text); font-weight: 500; }
+        .award.honor i { color: var(--gold); }
+        .award .award-by { color: var(--muted); font-weight: 400; }
+
         .pub-links {
             display: flex;
-            gap: 0.75rem;
-            margin-top: 0.6rem;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin-top: 0.55rem;
         }
-        
         .pub-link {
-            padding: 0.25rem 0.75rem;
-            background: var(--secondary-color);
-            color: white;
-            text-decoration: none;
-            border-radius: 4px;
-            font-size: 0.875rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            padding: 0.15rem 0.6rem;
+            font-size: 0.8rem;
             font-weight: 500;
-            transition: background 0.3s, transform 0.2s;
+            color: var(--text);
+            border: 1px solid var(--rule);
+            border-radius: 4px;
+            transition: border-color 0.2s, color 0.2s;
         }
-        
-        .pub-link:hover,
-        .pub-link:focus {
-            background: var(--primary-color);
-            transform: translateY(-1px);
-        }
+        .pub-link i { font-size: 0.75rem; color: var(--muted); transition: color 0.2s; }
+        .pub-link:hover { border-color: var(--accent); color: var(--accent); }
+        .pub-link:hover i { color: var(--accent); }
 
-        .badge {
-            display: inline-block;
-            margin-left: 0.5rem;
-            padding: 0.15rem 0.45rem;
-            font-size: 0.75rem;
-            border-radius: 999px;
-            background: #f1c40f;
-            color: #000;
-            font-weight: 600;
-            vertical-align: middle;
-        }
-
-        footer {
-            background: var(--primary-color);
-            color: white;
-            text-align: center;
-            padding: 1.5rem;
-            margin-top: 3rem;
-        }
-        
-        footer p {
-            color: white;
-            margin: 0;
-        }
-
-        /* Mobile Responsive Design */
-        @media screen and (max-width: 768px) {
-            .nav-container {
-                padding: 1rem;
-            }
-            
-            .hamburger {
-                display: flex;
-            }
-            
+        /* ---------- RESPONSIVE ---------- */
+        @media (max-width: 768px) {
+            .nav-container { padding: 0.8rem 1.25rem; }
+            .hamburger { display: flex; }
             .nav-menu {
-                position: fixed;
-                left: -100%;
-                top: 60px;
-                flex-direction: column;
-                background: white;
-                width: 100%;
-                padding: 2rem;
-                box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-                transition: 0.3s;
-                border-top: 1px solid var(--border-color);
-            }
-            
-            .nav-menu.active {
+                position: absolute;
+                top: 100%;
                 left: 0;
+                right: 0;
+                flex-direction: column;
+                gap: 0;
+                background: #fff;
+                border-bottom: 1px solid var(--rule);
+                box-shadow: 0 8px 16px rgba(0, 0, 0, 0.06);
+                padding: 0.5rem 1.25rem 0.75rem;
+                visibility: hidden;
+                opacity: 0;
+                transform: translateY(-6px);
+                transition: opacity 0.2s, transform 0.2s, visibility 0.2s;
             }
-            
-            .container {
-                padding: 1rem;
-            }
-            
-            .hero {
-                gap: 1.5rem;
-                padding: 1.5rem 0;
-            }
-            
-            .profile-img {
-                width: 120px;
-                height: 120px;
-            }
-            
-            .profile-info h1 {
-                font-size: 1.8rem;
-            }
-            
-            .title {
-                font-size: 1rem;
-            }
-            
-            section {
-                padding: 1.5rem 0;
-            }
-            
-            section h2 {
-                font-size: 1.6rem;
-            }
-            
-            .pub-item {
-                padding: 1rem;
-            }
-            
-            .pub-item h3 {
-                font-size: 1rem;
-            }
-            
-            .pub-links {
-                flex-wrap: wrap;
-            }
+            .nav-menu.active { visibility: visible; opacity: 1; transform: none; }
+            .nav-link { display: block; padding: 0.7rem 0; }
+
+            .container { padding: 0 1.25rem 3rem; }
+            .hero { gap: 1.25rem; padding: 1.75rem 0 1rem; }
+            .profile-img { width: 112px; height: 112px; }
+            .profile-info h1 { font-size: 1.85rem; }
+            .title { font-size: 1rem; }
+            h2 { font-size: 1.35rem; }
+            .news-list li { grid-template-columns: 1fr; gap: 0.1rem; }
+            .pub { grid-template-columns: 2.75rem 1fr; gap: 0.75rem; }
+            .pub-year { font-size: 0.9rem; }
+            .pub-title { font-size: 1.02rem; }
         }
 
-        @media screen and (max-width: 480px) {
-            .hero {
-                gap: 1rem;
-            }
-            
-            .profile-img {
-                width: 80px;
-                height: 80px;
-            }
-            
-            .profile-info h1 {
-                font-size: 1.5rem;
-            }
-            
-            .title {
-                font-size: 0.95rem;
-            }
-            
-            .affiliation {
-                font-size: 0.9rem;
-            }
-            
-            .social-links {
-                gap: 0.75rem;
-            }
-            
-            .social-links a {
-                font-size: 1.2rem;
-                padding: 0.2rem;
-            }
-            
-            .pub-item {
-                padding: 0.9rem;
-            }
+        @media (max-width: 480px) {
+            .hero { gap: 1rem; align-items: flex-start; }
+            .profile-img { width: 84px; height: 84px; }
+            .profile-info h1 { font-size: 1.55rem; }
+            .title { font-size: 0.95rem; }
+            .affiliation { font-size: 0.9rem; }
+            .social-links { flex-wrap: wrap; gap: 0.2rem; margin-top: 0.6rem; }
+            .social-links .cv-link { margin-left: 0.2rem; }
+            .pub { grid-template-columns: 1fr; gap: 0.1rem; }
+            .pub-year { font-size: 0.85rem; }
         }
 
-        /* Print styles */
+        /* ---------- PRINT ---------- */
         @media print {
-            .navbar,
-            .social-links,
-            .pub-links,
-            footer {
-                display: none;
-            }
-            
-            body {
-                font-size: 12pt;
-            }
-            
-            .container {
-                max-width: 100%;
-            }
+            .navbar, .social-links, .pub-links, .skip-link, .news-more summary { display: none; }
+            .news-more > * { display: block; }
+            body { font-size: 11pt; }
+            .container { max-width: 100%; padding: 0; }
+            a { color: inherit; }
         }
 
-        /* High contrast mode support */
-        @media (prefers-contrast: high) {
-            :root {
-                --primary-color: #000;
-                --secondary-color: #0066cc;
-                --text-dark: #000;
-                --text-light: #444;
-            }
+        /* ---------- ACCESSIBILITY PREFERENCES ---------- */
+        @media (prefers-contrast: more) {
+            :root { --ink: #000; --text: #000; --muted: #3d444c; --accent: #0b4a80; --rule: #9aa3ad; }
         }
-
-        /* Reduced motion support */
         @media (prefers-reduced-motion: reduce) {
-            * {
-                animation-duration: 0.01ms !important;
-                animation-iteration-count: 1 !important;
-                transition-duration: 0.01ms !important;
-            }
-            
-            html {
-                scroll-behavior: auto;
-            }
+            *, *::before, *::after { transition-duration: 0.01ms !important; }
+            html { scroll-behavior: auto; }
         }
     </style>
 </head>
 
 <body>
-    <!-- Skip to main content for accessibility -->
     <a href="#main" class="skip-link">Skip to main content</a>
 
-    <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <nav class="navbar" aria-label="Main navigation">
         <div class="nav-container">
-            <a class="nav-logo" href="#">Yotam Liel</a>
-            
+            <a class="nav-logo" href="#top">Yotam Liel</a>
+
             <button class="hamburger" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
-                <span></span>
-                <span></span>
-                <span></span>
+                <span></span><span></span><span></span>
             </button>
-            
+
             <ul class="nav-menu" id="nav-menu">
-                <li><a class="nav-link" href="#">Home</a></li>
+                <li><a class="nav-link" href="#top">About</a></li>
+                <li><a class="nav-link" href="#news">News</a></li>
                 <li><a class="nav-link" href="#publications">Publications</a></li>
-                <li><a class="nav-link" href="cv.pdf" target="_blank" rel="noopener noreferrer">CV</a></li>
+                <li><a class="nav-link" href="cv.pdf" target="_blank" rel="noopener">CV</a></li>
             </ul>
         </div>
     </nav>
 
-    <main class="container" id="main" role="main">
+    <main class="container" id="main">
 
         <!-- HERO -->
-        <section class="hero">
-            <img src="profile.jpg" class="profile-img" alt="Yotam Liel profile photo" loading="lazy">
+        <section class="hero" id="top">
+            <!-- Above the fold: load eagerly with high priority (not lazy) -->
+            <img src="profile.jpg" class="profile-img" alt="Portrait of Yotam Liel"
+                 width="168" height="168" fetchpriority="high" decoding="async">
 
             <div class="profile-info">
                 <h1>Yotam Liel</h1>
                 <p class="title">Postdoctoral Research Fellow, Cornell Tech</p>
-                <p class="affiliation">Cornell University, New York</p>
+                <p class="affiliation">Rothschild Postdoctoral Fellow · Cornell University, New York</p>
 
-                <div class="social-links" role="list">
-                    <a href="/cdn-cgi/l/email-protection#c5bca9f1f6f3f685a6aab7aba0a9a9eba0a1b0" aria-label="Email Yotam Liel" role="listitem">
-                        <i class="fas fa-envelope" aria-hidden="true"></i>
-                    </a>
-
-                    <!-- Google Scholar icon -->
-                    <a href="https://scholar.google.com/citations?user=1L_Vy-8AAAAJ&hl=en&inst=2457744612629960019" 
-                       target="_blank" 
-                       rel="noopener noreferrer" 
-                       aria-label="Google Scholar profile" 
-                       role="listitem">
-                        <i class="fas fa-graduation-cap" aria-hidden="true"></i>
-                    </a>
-
-                    <!-- LinkedIn -->
-                    <a href="https://www.linkedin.com/in/yotam-liel/" 
-                       target="_blank" 
-                       rel="noopener noreferrer" 
-                       aria-label="LinkedIn profile" 
-                       role="listitem">
-                        <i class="fab fa-linkedin" aria-hidden="true"></i>
-                    </a>
-                </div>
+                <ul class="social-links">
+                    <li>
+                        <a href="mailto:yl4363@cornell.edu" aria-label="Email Yotam Liel">
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://scholar.google.com/citations?user=1L_Vy-8AAAAJ&amp;hl=en&amp;inst=2457744612629960019"
+                           target="_blank" rel="noopener" aria-label="Google Scholar profile">
+                            <i class="ai ai-google-scholar" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.linkedin.com/in/yotam-liel/"
+                           target="_blank" rel="noopener" aria-label="LinkedIn profile">
+                            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="cv.pdf" class="cv-link" target="_blank" rel="noopener" aria-label="Curriculum vitae (PDF)">
+                            <i class="fa-regular fa-file-lines" aria-hidden="true"></i> CV
+                        </a>
+                    </li>
+                </ul>
             </div>
         </section>
 
         <!-- ABOUT -->
-        <section aria-label="About">
+        <section class="prose" aria-label="About">
             <p>
-                I am a Postdoctoral Research Fellow at Cornell Tech, Cornell University, working 
-                with <a href="https://mmoorr.github.io/www_personal/" target="_blank" rel="noopener noreferrer">Prof. Mor Naaman</a> as part of the <a href="https://s.tech.cornell.edu/" target="_blank" rel="noopener noreferrer">Social Technologies Lab</a>.
+                I am a Postdoctoral Research Fellow at Cornell Tech, Cornell University, working with
+                <a href="https://mmoorr.github.io/www_personal/" target="_blank" rel="noopener">Prof. Mor Naaman</a>
+                in the <a href="https://s.tech.cornell.edu/" target="_blank" rel="noopener">Social Technologies Lab</a>,
+                supported by the Rothschild Postdoctoral Fellowship.
                 I study how AI and algorithmic systems shape human judgment, work, and social interaction.
                 My research examines when people conform to or resist AI advice, how these systems reshape
                 opinions and human relationships, and when classic social psychology theories apply and
                 when they need updating for an AI-mediated world. I use theory-driven, large-scale
-                experiments and human-AI interaction paradigms to study these questions.
+                experiments and human–AI interaction paradigms to study these questions.
             </p>
             <p>
-                I completed my PhD in Information Systems Management at Tel Aviv University, where I was advised by 
-                <a href="https://en-coller.tau.ac.il/profile/zalmanso" target="_blank" rel="noopener noreferrer">Prof. Lior Zalmanson</a> 
-                and part of the <a href="https://aimlab.sites.tau.ac.il/" target="_blank" rel="noopener noreferrer">AIMLAB</a>,
-                and a fellow at <a href="https://datascience.tau.ac.il/" target="_blank" rel="noopener noreferrer">Tel Aviv University's Center for AI and Data Science</a>.
+                I received my PhD in Management of Information Systems and Technology from Tel Aviv University,
+                advised by <a href="https://en-coller.tau.ac.il/profile/zalmanso" target="_blank" rel="noopener">Prof. Lior Zalmanson</a>
+                and <a href="https://en-coller.tau.ac.il/profile/galos" target="_blank" rel="noopener">Prof. Gal Oestreicher-Singer</a>,
+                as part of the <a href="https://aimlab.sites.tau.ac.il/" target="_blank" rel="noopener">AIMLAB</a> and as a fellow of
+                <a href="https://datascience.tau.ac.il/" target="_blank" rel="noopener">Tel Aviv University's Center for AI and Data Science</a>.
+                My dissertation, Turning Off Your Better Judgment – Conformity to Algorithmic Recommendations,
+                received the 2026 ACM SIGMIS Doctoral Dissertation Award.
             </p>
             <p>
-                Before my PhD, I was a product manager at various tech firms. I hold an MSc in
-                Information Systems Management (magna cum laude) and a BA in Economics and Philosophy
-                (magna cum laude), both from Tel Aviv University.
+                Before my PhD, I worked in product and digital roles at technology companies. I hold an MSc in
+                Management of Information Systems and Technology and a BA in Economics and Philosophy,
+                both magna cum laude from Tel Aviv University.
             </p>
         </section>
 
         <!-- NEWS -->
-        <section aria-label="Recent News">
-            <h2>Recent News</h2>
+        <section id="news" aria-labelledby="news-heading">
+            <h2 id="news-heading">News</h2>
             <ul class="news-list">
-                <li><span class="date">December 2025</span> Paper published in <a href="https://www.tandfonline.com/doi/abs/10.1080/07421222.2025.2561390" 
-                       target="_blank" 
-                       rel="noopener noreferrer">
-                        JMIS!
-                    </a></li>
-                <li><span class="date">October 2025</span> Joined Cornell Tech as a Postdoctoral Research Fellow (Social Technologies Lab).</li>
-                <li><span class="date">February 2025</span> Awarded the Rothschild Postdoctoral Fellowship for Outstanding Young Scholars.</li>
-                <li><span class="date">August 2024</span> Best Paper Honorable Mention at the Academy of Management Conference.</li>
+                <!-- Update the 2026 dates to month + year once known -->
+                <li>
+                    <span class="news-date">2026</span>
+                    <span><i class="fa-solid fa-award news-award" aria-hidden="true"></i>My dissertation received the <strong>ACM SIGMIS Doctoral Dissertation Award</strong>.</span>
+                </li>
+                <li>
+                    <span class="news-date">Fall 2026</span>
+                    <span>Teaching <em>Psychological and Social Aspects of Technology</em> (INFO 5310) at Cornell Tech.</span>
+                </li>
+                <li>
+                    <span class="news-date">Aug 2026</span>
+                    <span><i class="fa-solid fa-award news-award" aria-hidden="true"></i>Our <a href="https://www.tandfonline.com/doi/abs/10.1080/07421222.2025.2561390" target="_blank" rel="noopener">JMIS paper</a> received the <strong>AoM CTO Division Best Published Paper Award</strong>.</span>
+                </li>
+                <li>
+                    <span class="news-date">Dec 2025</span>
+                    <span>Paper published in the <a href="https://www.tandfonline.com/doi/abs/10.1080/07421222.2025.2561390" target="_blank" rel="noopener"><em>Journal of Management Information Systems</em></a>.</span>
+                </li>
             </ul>
+
+            <details class="news-more">
+                <summary><span class="more-label"></span></summary>
+                <ul class="news-list">
+                    <li>
+                        <span class="news-date">Oct 2025</span>
+                        <span>Joined Cornell Tech as a Postdoctoral Research Fellow (Social Technologies Lab).</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Feb 2025</span>
+                        <span>Awarded the Rothschild Postdoctoral Fellowship for Outstanding Young Scholars.</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Aug 2024</span>
+                        <span>Best Paper Recognition, AoM Technology and Innovation Management (CTO) Division.</span>
+                    </li>
+                </ul>
+            </details>
         </section>
 
         <!-- PUBLICATIONS -->
-        <section id="publications" aria-label="Publications">
-            <h2>Publications</h2>
-
-            <!-- Short one-line sentence with Google Scholar link -->
-            <p style="margin-bottom:1rem;">
-                Most recent publications on
-                <a href="https://scholar.google.com/citations?user=1L_Vy-8AAAAJ&hl=en&inst=2457744612629960019" 
-                   target="_blank" 
-                   rel="noopener noreferrer">Google Scholar</a>.
+        <section id="publications" aria-labelledby="pubs-heading">
+            <h2 id="pubs-heading">Publications</h2>
+            <p class="pub-intro prose">
+                For the most recent list, see my
+                <a href="https://scholar.google.com/citations?user=1L_Vy-8AAAAJ&amp;hl=en&amp;inst=2457744612629960019" target="_blank" rel="noopener">Google Scholar</a> profile.
             </p>
 
-            <article class="pub-item">
-                <h3>
-                    <a href="https://www.tandfonline.com/doi/abs/10.1080/07421222.2025.2561390" 
-                       target="_blank" 
-                       rel="noopener noreferrer">
-                        Turning Off Your Better Judgment: Algorithmic Conformity in Artificial Intelligence–Human Collaboration
-                    </a>
-                </h3>
-                <p class="venue">Journal of Management Information Systems, 2025</p>
-                <p class="authors">Yotam Liel &amp; Lior Zalmanson</p>
-                <div class="pub-links">
-                    <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5514199" class="pub-link" aria-label="Download PDF">PDF</a>
-                </div>
-            </article>
+            <!-- Journal articles -->
+            <div class="pub-group">
+                <h3>Journal Articles</h3>
+                <ol class="pub-list">
+                    <li class="pub">
+                        <span class="pub-year">2025</span>
+                        <div>
+                            <p class="pub-title">
+                                <a href="https://www.tandfonline.com/doi/abs/10.1080/07421222.2025.2561390" target="_blank" rel="noopener">
+                                    Turning Off Your Better Judgment: Algorithmic Conformity in Artificial Intelligence–Human Collaboration
+                                </a>
+                            </p>
+                            <p class="pub-authors"><span class="me">Y. Liel</span> &amp; L. Zalmanson</p>
+                            <p class="pub-venue"><cite>Journal of Management Information Systems</cite>, 42(4), 1087–1117</p>
+                            <p class="award win">
+                                <i class="fa-solid fa-award" aria-hidden="true"></i>
+                                <span>Best Published Paper Award <span class="award-by">· AoM CTO Division, 2026</span></span>
+                            </p>
+                            <div class="pub-links">
+                                <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5514199" class="pub-link" target="_blank" rel="noopener" aria-label="PDF of Turning Off Your Better Judgment (JMIS)">
+                                    <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>PDF
+                                </a>
+                                <a href="https://doi.org/10.1080/07421222.2025.2561390" class="pub-link" target="_blank" rel="noopener" aria-label="DOI of Turning Off Your Better Judgment (JMIS)">
+                                    <i class="fa-solid fa-link" aria-hidden="true"></i>DOI
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                </ol>
+            </div>
 
-            <article class="pub-item">
-                <h3>
-                    <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5813062" 
-                       target="_blank" 
-                       rel="noopener noreferrer">
-                        The Impact of Monetization Awareness on Online Content Consumption: A Shift Towards Supporting Value-Driven Choices
-                    </a>
-                </h3>
-                <p class="venue">Working Paper, 2025</p>
-                <p class="authors">Yotam Liel, Lior Zalmanson &amp; Mor Naaman</p>
-                <div class="pub-links">
-                    <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5813062" class="pub-link" aria-label="Download PDF">PDF</a>
-                </div>
-            </article>
+            <!-- Under review & working papers -->
+            <div class="pub-group">
+                <h3>Under Review &amp; Working Papers</h3>
+                <ol class="pub-list">
+                    <li class="pub">
+                        <span class="pub-year">2026</span>
+                        <div>
+                            <p class="pub-title">
+                                <a href="https://arxiv.org/abs/2610.27258" target="_blank" rel="noopener">
+                                    The Differential Effects of AI Abstention on Advice Acceptance
+                                </a>
+                            </p>
+                            <p class="pub-authors">N. Wolczynski*, <span class="me">Y. Liel</span>*, M. Saar-Tsechansky &amp; L. Zalmanson</p>
+                            <p class="pub-venue"><span class="status">Under review</span><cite>Information Systems Research</cite></p>
+                            <p class="pub-note">* Equal contribution</p>
+                            <div class="pub-links">
+                                <a href="https://arxiv.org/abs/2610.27258" class="pub-link" target="_blank" rel="noopener" aria-label="arXiv preprint of The Differential Effects of AI Abstention on Advice Acceptance">
+                                    <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>arXiv
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="pub">
+                        <span class="pub-year">2025</span>
+                        <div>
+                            <p class="pub-title">
+                                <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5813062" target="_blank" rel="noopener">
+                                    The Impact of Monetization Awareness on Online Content Consumption: A Shift Towards Supporting Value-Driven Choices
+                                </a>
+                            </p>
+                            <p class="pub-authors"><span class="me">Y. Liel</span>, L. Zalmanson &amp; M. Naaman</p>
+                            <p class="pub-venue"><span class="status neutral">Working paper</span></p>
+                            <div class="pub-links">
+                                <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5813062" class="pub-link" target="_blank" rel="noopener" aria-label="PDF of The Impact of Monetization Awareness on Online Content Consumption">
+                                    <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>PDF
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                </ol>
+            </div>
 
-            <article class="pub-item">
-                <h3>
-                    <a href="https://journals.aom.org/doi/abs/10.5465/AMPROC.2024.166bp" 
-                       target="_blank" 
-                       rel="noopener noreferrer">
-                        Between Formal Authority and Authority of Competence—The Mechanisms of Algorithmic Conformity
-                        <span class="badge">Best Paper</span>
-                    </a>
-                </h3>
-                <p class="venue">Academy of Management Proceedings, 2024</p>
-                <p class="authors">Yotam Liel &amp; Lior Zalmanson</p>
-                <div class="pub-links">
-                    <!--<a href="#" class="pub-link" aria-label="Download PDF">PDF</a>
-                    <a href="#" class="pub-link" aria-label="View presentation">Presentation</a>-->
-                </div>
-            </article>
-
-            <article class="pub-item">
-                <h3>
-                    <a href="https://journals.aom.org/doi/abs/10.5465/AMPROC.2023.277bp" 
-                       target="_blank" 
-                       rel="noopener noreferrer">
-                        Turning Off Your Better Judgment—Conformity to Algorithmic Recommendations
-                        <span class="badge">Best Paper</span>
-                    </a>
-                </h3>
-                <p class="venue">Academy of Management Proceedings, 2023</p>
-                <p class="authors">Yotam Liel &amp; Lior Zalmanson</p>
-                <div class="pub-links">
-                    <!--<a href="#" class="pub-link" aria-label="Download PDF">PDF</a>
-                    <a href="#" class="pub-link" aria-label="View slides">Slides</a>-->
-                </div>
-            </article>
-
-            <article class="pub-item">
-                <h3>
-                    <a href="https://aisel.aisnet.org/icis2020/hci_artintel/hci_artintel/17/" 
-                       target="_blank" 
-                       rel="noopener noreferrer">
-                        What if an AI Told You That 2+2 is 5? Conformity to Algorithmic Recommendations
-                        <span class="badge">Best Paper</span>
-                    </a>
-                </h3>
-                <p class="venue">International Conference on Information Systems (ICIS), 2020</p>
-                <p class="authors">Yotam Liel &amp; Lior Zalmanson</p>
-                <div class="pub-links">
-                    <a href="https://www.researchgate.net/profile/Lior-Zalmanson/publication/346641548_What_If_an_AI_Told_You_That_2_2_Is_5_Conformity_to_Algorithmic_Recommendations/links/651eb45bd717ef1293cedade/What-If-an-AI-Told-You-That-2-2-Is-5-Conformity-to-Algorithmic-Recommendations.pdf" class="pub-link" aria-label="Download PDF">PDF</a>
-                
-                </div>
-            </article>
+            <!-- Conference proceedings -->
+            <div class="pub-group">
+                <h3>Peer-Reviewed Conference Proceedings</h3>
+                <ol class="pub-list">
+                    <li class="pub">
+                        <span class="pub-year">2024</span>
+                        <div>
+                            <p class="pub-title">
+                                <a href="https://journals.aom.org/doi/abs/10.5465/AMPROC.2024.166bp" target="_blank" rel="noopener">
+                                    Between Formal Authority and Authority of Competence – The Mechanisms of Algorithmic Conformity
+                                </a>
+                            </p>
+                            <p class="pub-authors"><span class="me">Y. Liel</span> &amp; L. Zalmanson</p>
+                            <p class="pub-venue"><cite>Academy of Management Proceedings</cite></p>
+                            <p class="award honor">
+                                <i class="fa-solid fa-medal" aria-hidden="true"></i>
+                                <span>Best Paper Recognition <span class="award-by">· AoM CTO Division</span></span>
+                            </p>
+                        </div>
+                    </li>
+                    <li class="pub">
+                        <span class="pub-year">2023</span>
+                        <div>
+                            <p class="pub-title">
+                                <a href="https://journals.aom.org/doi/abs/10.5465/AMPROC.2023.277bp" target="_blank" rel="noopener">
+                                    Turning Off Your Better Judgment – Conformity to Algorithmic Recommendations
+                                </a>
+                            </p>
+                            <p class="pub-authors"><span class="me">Y. Liel</span> &amp; L. Zalmanson</p>
+                            <p class="pub-venue"><cite>Academy of Management Proceedings</cite></p>
+                            <p class="award honor">
+                                <i class="fa-solid fa-medal" aria-hidden="true"></i>
+                                <span>Best Conference Paper Runner-Up <span class="award-by">· AoM CTO Division</span></span>
+                            </p>
+                        </div>
+                    </li>
+                    <li class="pub">
+                        <span class="pub-year">2020</span>
+                        <div>
+                            <p class="pub-title">
+                                <a href="https://aisel.aisnet.org/icis2020/hci_artintel/hci_artintel/17/" target="_blank" rel="noopener">
+                                    What If an AI Told You That 2 + 2 Is 5? Conformity to Algorithmic Recommendations
+                                </a>
+                            </p>
+                            <p class="pub-authors"><span class="me">Y. Liel</span> &amp; L. Zalmanson</p>
+                            <p class="pub-venue"><cite>International Conference on Information Systems (ICIS)</cite></p>
+                            <p class="award win">
+                                <i class="fa-solid fa-award" aria-hidden="true"></i>
+                                <span>Best in Track <span class="award-by">· Short Research Paper, ICIS</span></span>
+                            </p>
+                            <div class="pub-links">
+                                <a href="https://www.researchgate.net/profile/Lior-Zalmanson/publication/346641548_What_If_an_AI_Told_You_That_2_2_Is_5_Conformity_to_Algorithmic_Recommendations/links/651eb45bd717ef1293cedade/What-If-an-AI-Told-You-That-2-2-Is-5-Conformity-to-Algorithmic-Recommendations.pdf" class="pub-link" target="_blank" rel="noopener" aria-label="PDF of What If an AI Told You That 2 + 2 Is 5 (ICIS 2020)">
+                                    <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>PDF
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                </ol>
+            </div>
         </section>
 
     </main>
 
-    <footer role="contentinfo">
-        <p>&copy; 2025 Yotam Liel. All Rights Reserved.</p>
-    </footer>
-
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-        // Mobile menu toggle
-        document.addEventListener('DOMContentLoaded', function() {
+    <script>
+        // Mobile menu
+        (function () {
             const hamburger = document.querySelector('.hamburger');
-            const navMenu = document.querySelector('.nav-menu');
-            
-            if (hamburger) {
-                hamburger.addEventListener('click', function() {
-                    const isExpanded = this.getAttribute('aria-expanded') === 'true';
-                    this.setAttribute('aria-expanded', !isExpanded);
-                    navMenu.classList.toggle('active');
-                });
-                
-                // Close menu when clicking on a link (mobile)
-                document.querySelectorAll('.nav-link').forEach(link => {
-                    link.addEventListener('click', () => {
-                        navMenu.classList.remove('active');
-                        hamburger.setAttribute('aria-expanded', 'false');
-                    });
-                });
-                
-                // Close menu when clicking outside
-                document.addEventListener('click', function(event) {
-                    if (!hamburger.contains(event.target) && !navMenu.contains(event.target)) {
-                        navMenu.classList.remove('active');
+            const navMenu = document.getElementById('nav-menu');
+            if (!hamburger || !navMenu) return;
+
+            function setOpen(open) {
+                hamburger.setAttribute('aria-expanded', String(open));
+                navMenu.classList.toggle('active', open);
+            }
+
+            hamburger.addEventListener('click', function () {
+                setOpen(this.getAttribute('aria-expanded') !== 'true');
+            });
+            navMenu.querySelectorAll('.nav-link').forEach(function (link) {
+                link.addEventListener('click', function () { setOpen(false); });
+            });
+            document.addEventListener('click', function (e) {
+                if (!hamburger.contains(e.target) && !navMenu.contains(e.target)) setOpen(false);
+            });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') { setOpen(false); hamburger.focus(); }
+            });
+        })();
+    </script>
+</body>
+</html>
